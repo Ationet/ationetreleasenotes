@@ -16,6 +16,7 @@
 
 
 # Contents
+- [2026, December 16 - v2.6.8750](/ATIONET-Console/v2.6.8750_EN.md)
 - [2026, December 2 - v2.6.8700](/ATIONET-Console/v2.6.8700_EN.md)
 - [2026, November 18 - v2.6.8650](/ATIONET-Console/v2.6.8650_EN.md)
 - [2026, November 4 - v2.6.8600](/ATIONET-Console/v2.6.8600_EN.md)
